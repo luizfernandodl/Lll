@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio dos Cadeados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🔐 Desafio dos Cadeados</h1>
+
+  <div id="cadeado1" class="cadeado">
+    <p>Cadeado 1</p>
+    <input type="text" id="senha1" placeholder="Digite a senha">
+    <button onclick="verificarSenha(1)">Desbloquear</button>
+  </div>
+
+  <div id="cadeado2" class="cadeado escondido">
+    <p>Cadeado 2</p>
+    <input type="text" id="senha2" placeholder="Digite a senha">
+    <button onclick="verificarSenha(2)">Desbloquear</button>
+  </div>
+
+  <div id="cadeado3" class="cadeado escondido">
+    <p>Cadeado 3</p>
+    <input type="text" id="senha3" placeholder="Digite a senha">
+    <button onclick="verificarSenha(3)">Desbloquear</button>
+  </div>
+
+  <div id="cadeado4" class="cadeado escondido">
+    <p>Cadeado 4</p>
+    <input type="text" id="senha4" placeholder="Digite a senha">
+    <button onclick="verificarSenha(4)">Desbloquear</button>
+  </div>
+
+  <div id="mensagemFinal" class="escondido">
+    <h2>🎉 Parabéns! Você concluiu o desafio!</h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
